@@ -1,0 +1,3 @@
+[www.BankruptcyDischargeSettlement.com](https://www.daf.ag/www-bankruptcydischargesettlement-com/)
+
+If you received an order of discharge of Chapter 7 Bankruptcy and you had a credit report issued by one or more of the defendants that contained debts, accounts, judgments or other obligations that had been discharged in bankruptcy but were not reported as such, you may be entitled to benefits from the FCRA class action settlement.
